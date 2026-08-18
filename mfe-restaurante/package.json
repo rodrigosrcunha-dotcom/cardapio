@@ -1,0 +1,19 @@
+{
+  "name": "mfe-restaurante",
+  "version": "1.0.0",
+  "description": "Aplicação de Micro Frontends para Restaurante",
+  "private": true,
+  "workspaces": [
+    "container",
+    "cardapio",
+    "pedido"
+  ],
+  "scripts": {
+    "start": "concurrently \"npm start --workspace=container\" \"npm start --workspace=cardapio\" \"npm start --workspace=pedido\"",
+    "build": "npm run build --workspaces",
+    "dev": "concurrently \"npm run dev --workspace=container\" \"npm run dev --workspace=cardapio\" \"npm run dev --workspace=pedido\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}

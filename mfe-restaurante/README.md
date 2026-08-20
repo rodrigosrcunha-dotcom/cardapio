@@ -17,5 +17,5 @@ Aplicação web desenvolvida com a arquitetura de **Micro Frontends (MFE)** util
 ### Passo a passo
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git](https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git)
+   git clone [https://github.com/rodrigosrcunha-dotcom/cardapio(https://github.com/rodrigosrcunha-dotcom/cardapio)
    cd SEU_REPOSITORIO
